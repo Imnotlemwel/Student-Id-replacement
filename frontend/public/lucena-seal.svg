@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title">
+  <title id="title">Dalubhasaan ng Lungsod ng Lucena seal</title>
+  <defs>
+    <path id="seal-arc" d="M 34 166 A 126 126 0 0 1 286 166" />
+    <clipPath id="shield-clip"><path d="M76 86 110 55h100l34 31-15 19v100q-2 17-17 22l-62 23-62-23q-15-5-17-22V105z" /></clipPath>
+  </defs>
+  <circle cx="160" cy="160" r="155" fill="#fff" stroke="#111" stroke-width="2.5" />
+  <circle cx="160" cy="160" r="138" fill="none" stroke="#111" stroke-width="1.5" />
+  <text fill="#111" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" letter-spacing=".35">
+    <textPath href="#seal-arc" startOffset="50%" text-anchor="middle">DALUBHASAAN NG LUNGSOD NG LUCENA</textPath>
+  </text>
+  <text x="160" y="59" text-anchor="middle" fill="#111" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" font-style="italic">Formerly City College of Lucena</text>
+  <circle cx="24" cy="176" r="5" fill="#111" />
+  <circle cx="296" cy="176" r="5" fill="#111" />
+  <circle cx="160" cy="160" r="111" fill="#3659d6" stroke="#111" stroke-width="2" />
+  <path d="M76 86 110 55h100l34 31-15 19v100q-2 17-17 22l-62 23-62-23q-15-5-17-22V105z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" />
+  <g clip-path="url(#shield-clip)">
+    <path d="M68 156h184v76H68z" fill="#ffdf00" />
+    <path d="M72 155h176" stroke="#111" stroke-width="3" />
+    <path d="M88 138c20-14 27-12 45-7 14 4 23 3 37-1 13-4 27-2 43 3l-9 7c-15-5-26-4-39 0-15 5-27 4-43 0-12-4-21-4-34 1z" fill="#3156d3" />
+    <path d="M104 128c18-7 26-5 41 0 13 4 25 4 39 0 10-3 19-3 27-1" fill="none" stroke="#3156d3" stroke-width="5" />
+    <path d="M155 126q3-19 2-32" fill="none" stroke="#68421e" stroke-width="5" />
+    <path d="M158 101q-25-13-28-30 18 5 29 20-6-24 5-34 8 17 2 34 16-22 34-21-7 19-32 31 20-10 35-2-12 14-38 11z" fill="#13852d" stroke="#175a27" stroke-width="1.5" />
+    <path d="M114 204q23-8 45 0 22-8 46 0l-4 24q-20-7-42 0-23-7-44 0z" fill="#fff" stroke="#171717" stroke-width="2.5" />
+    <path d="M159 205v20m-40-17 38 17m44-17-39 17" fill="none" stroke="#171717" stroke-width="1.5" />
+    <path d="M159 187v-19m-8 8h16" stroke="#117b35" stroke-width="4" />
+    <path d="M160 165c-12 10-10 19 0 23 12-5 12-14 0-23z" fill="#e3342f" stroke="#a41418" stroke-width="1.5" />
+    <path d="M160 171c-5 5-4 9 0 12 5-4 5-8 0-12z" fill="#ffcf22" />
+  </g>
+  <path d="M76 86 110 55h100l34 31-15 19v100q-2 17-17 22l-62 23-62-23q-15-5-17-22V105z" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" />
+  <text x="160" y="301" text-anchor="middle" fill="#111" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" letter-spacing="8">2001</text>
+</svg>
